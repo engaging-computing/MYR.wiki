@@ -9,7 +9,7 @@ MYR uses some core technologies.
 This handles all of the major technology going into it. It should be mentioned that we also do leverage a lot of the Aframe registry for various parts of the project. Ace Editor makes it so we can focus on building MYR and not another great editor. 
 
 # MYR 
-MYR is a singleton that produces JSON for us. We render that JSON into the respective components and pass it to React and render it in the DOM. React does not manage state of the objects in MYR but only the system surrounding.  MYR itself provides a default object that we squash together with any object that is being passed in the constructor. This is the `box()` for example:
+MYR is a singleton that produces JSON for us. We render that JSON into the respective components and pass it to React and render it in the DOM. React does not manage state of the objects in MYR but only the system surrounding.  MYR itself provides a default object that we squash together with any object that is being passed in the constructor. This is `box()` for example:
 ```
 box = (obj) => {
     let el = this.core("box");      // get default object from myr.core() with "box" geometry
