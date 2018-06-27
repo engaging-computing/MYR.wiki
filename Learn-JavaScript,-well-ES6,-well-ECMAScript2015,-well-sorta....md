@@ -1,9 +1,9 @@
 # So say you're new...
-Web development is a massive topic with more content than even the most productive person in the world could ever master. You need to know about domains, networks, frontends, and backends, just to name a few massive subjects unto themselves. If it feels dauntless, don't worry it happens and we are in this together. You can get help from the team we can help you fix your bugs. 
+Web development is a massive topic with more content than even the most productive person in the world could ever master. You need to know about domains, networks, frontends, and backends, just to name a few massive subjects unto themselves. If it feels dauntless, don't worry it happens and we are in this together. You can get help from the team, we can help you fix your bugs. 
 
 Learning Web goes kinda like this:
 1. **HTML** - Markup, not a programming language, it describes data
-2. **CSS** - CASCADING Style Sheets, cascading is the big idea and it is used to style a webpage
+2. **CSS** - CASCADING Style Sheets, cascading is the big idea and it is used to style webpages
 3. **JS** - This is a programming language. Kinda weird sometimes what do you think `1+'1'` would equal?
 4. **Databases** - you know what they are
 5. **Networks** - domains, certificates, security etc.
