@@ -1,0 +1,30 @@
+# THIS PAGE IS A WORK IN PROGRESS  
+If something seems wrong or doesn't make sense, I'm sorry. --Jason
+
+***
+
+MYR has two main GitHub branches. These are master and dev. Both are restricted to only allow commits via approved pull requests.
+* Master is the current source code for MYR. It has gone through testing and is fully functional. It is deployed to [learnmyr.org](https://learnmyr.org)
+* Dev is the source code that is currently undergoing final tests. It is deployed to [dev.learnmyr.org](https://dev.learnmyr.org).
+
+# Getting Started  
+1. Visit [github.com/isenseDev/MYR](https://github.com/isenseDev/MYR). In the top right corner, click "Fork" and follow the directions.
+1. On your computer, run the following commands. (This requires git to be installed.)
+```
+git clone https://github.com/[your-username]/MYR.git  
+cd MYR  
+git remote add upstream https://github.com/isenseDev/MYR.git
+```
+
+# Submitting Code
+1. Ensure that your code is committed and pushed to your repo.
+1. Create a pull request at [github.com/isenseDev/MYR/pulls](https://github.com/isenseDev/MYR/pulls).
+1. If there is a yellow prompt to create a pull request from your fork, click that button. Otherwise, click the button that says "New pull request".
+1. Ensure that you are pulling from the correct branch on your fork into the dev branch of the isenseDev/MYR base repository. 
+1. Create a title that is informative to your changes. If you need to explain more than you can in the title, make comments in the description.
+1. Request a review from members of the MYR team.
+1. Add the pull request to the MYR project on the sidebar.
+1. Add any appropriate labels.
+1. Add the pull request to the MYR project.
+1. Resolve any merge conflicts.
+1. Click the button at the bottom to create a pull request.
