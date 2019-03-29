@@ -48,11 +48,5 @@ git checkout [username]/[branch-name]
 Pulls into master will be approved by either the lead MYR developer or his/her designee.
 1. The MYR team will all test the code at [dev.learnmyr.org](https://dev.learnmyr.org).
 1. After the team has tested the new code, they will each add a comment to the pull request stating so.
-this needs work
-1. Look at the files changed to see if there are any obvious issues.
-1. Pull the changes to your local repository to check for errors.
-1. Run the code and test it.
-1. Click the review changes in the top right corner.
-1. If you had issues, click request changes. If it worked, click approve.
-1. Create a comment explaining what you found and what system you tested it on.
-1. If the changes are ready to be merged into dev, click "merge changes" at the bottom of the screen.
+1. After enough team members have tested the code, the lead MYR developer or his/her designee will approve and merge the code.
+1. The lead developer or his/her designee will deploy the changes to [learnmyr.org](https://learnmyr.org).
