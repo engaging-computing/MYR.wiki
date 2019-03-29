@@ -34,7 +34,8 @@ git remote add upstream https://github.com/isenseDev/MYR.git
 1. Pull the changes to your local repository to check for errors.
 ```
 git remote add [username] https://github.com/[username]/MYR.git
-git pull [username] [branch-name]
+git fetch [username]
+git checkout [username]/[branch-name]
 ```
 1. Run the code and test it.
 1. Click the review changes in the top right corner.
