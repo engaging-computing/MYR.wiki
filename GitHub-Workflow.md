@@ -45,8 +45,7 @@ git checkout [username]/[branch-name]
 1. The lead developer or his/her designee will deploy the changes to [dev.learnmyr.org](https://dev.learnmyr.org).
 
 # Approving a Pull Request into Master
-Pulls into master will be approved by either the lead MYR developer or his/her designee.
 1. The MYR team will all test the code at [dev.learnmyr.org](https://dev.learnmyr.org).
-1. After the team has tested the new code, they will each add a comment to the pull request stating so.
+1. After the team has tested the new code, they will each add a comment to the pull request stating so. This comment will include any issues that occurred, any general comments, and what OS and browser was used.
 1. After enough team members have tested the code, the lead MYR developer or his/her designee will approve and merge the code.
 1. The lead developer or his/her designee will deploy the changes to [learnmyr.org](https://learnmyr.org).
