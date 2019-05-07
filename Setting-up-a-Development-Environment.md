@@ -8,7 +8,7 @@
   * GitLens
  * ESLint
 1. Install React Dev Tools in Google Chrome.
-1. Visit [github.com/isenseDev/MYR](https://github.com/engaging-computing/MYR). In the top right corner, click "Fork" and follow the directions.
+1. Visit [github.com/engaging-computing/MYR](https://github.com/engaging-computing/MYR). In the top right corner, click "Fork" and follow the directions.
 1. On your computer, run the following commands. (This requires git to be installed.)
 ```
 git clone https://github.com/[your-username]/MYR.git  
