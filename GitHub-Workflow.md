@@ -17,7 +17,7 @@ git remote add upstream https://github.com/engaging-computing/MYR.git
 1. If there is a yellow prompt to create a pull request from your fork, click that button. Otherwise, click the button that says "New pull request".
 1. Ensure that you are pulling from the correct branch on your fork into the dev branch of the engaging-computing/MYR base repository. 
 1. Create a title that is informative to your changes. If you need to explain more than you can in the title, make comments in the description.
-1. Request a review from members of the MYR team.
+1. Request a review from "MYR" if pulling into dev or "MYR Leadership Team" if pulling into master. (These are GitHub teams that will automatically notify everyone that should be notified.)
 1. Add the pull request to the MYR project on the sidebar.
 1. Add any appropriate labels.
 1. Add the pull request to the MYR project.
