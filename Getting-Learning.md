@@ -4,7 +4,7 @@ Web development is a massive topic with more content than even the most producti
 Learning Web goes kinda like this:
 1. **HTML** - Markup, not a programming language, it describes data
 1. **CSS** - CASCADING Style Sheets, cascading is the big idea and it is used to style webpages
-1. **JS** - This is a programming language. Kinda weird sometimes what do you think `1+'1'` would equal?
+1. **JS** - This is a programming language. Kinda weird sometimes. What do you think `1+'1'` would equal?
 1. **Databases** - you know what they are
 1. **Networks** - domains, certificates, security etc.
 1. **JS flavor of the year...**
