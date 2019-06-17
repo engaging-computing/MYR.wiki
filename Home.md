@@ -5,7 +5,7 @@ MYR uses Aframe, a fantastic open source project, to render objects and effects 
 
 To contribute to MYR:
 * If you have feature requests or suggestions, please add them to the [projects board](https://github.com/isenseDev/MYR/projects).  
-  * If you're not a part of the MYR team, please send your ideas to [support@learnmyr.org](support@learnmyr.org).
+  * If you're not a part of the MYR team, please send your ideas to [mailto:support@learnmyr.org](support@learnmyr.org).
 * If you found a bug that should be fixed, please report it on the [issues list](https://github.com/isenseDev/MYR/issues).
 
 Thanks!
