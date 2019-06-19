@@ -18,4 +18,4 @@ Rules of note:
 * Use const for constant variables.
 * Use === or !==. Do not use == or !=.
 
-The style guide extends 2 existing style guides. The rules for eslint:recommended can be found [here](https://eslint.org/docs/rules/). The rules for react:recommended can be found [here](https://www.npmjs.com/package/eslint-plugin-react#recommended).
+The style guide extends 2 existing style guides. The rules for eslint:recommended can be found [here](https://eslint.org/docs/rules/). The rules for react:recommended can be found [here](https://www.npmjs.com/package/eslint-plugin-react#recommended). Some of these rules have been turned off as can be seen in .eslintrc.json.
