@@ -6,6 +6,7 @@
 * Use const for constant variables.
 * Use === or !==. Do not use == or !=.
 * In a comma separated list, items should have a space between each item.
+* Numbers with a decimal should start with a 0 (e.x. 0.8 not .8).
 
 # MYR Source Code
 The MYR source code style guide is enforced through eslint. The set of rules can be found in .eslintrc.json.
