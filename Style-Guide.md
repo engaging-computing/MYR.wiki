@@ -5,6 +5,7 @@
 * The use of var is not permitted. You must use let or const.
 * Use const for constant variables.
 * Use === or !==. Do not use == or !=.
+* In a comma separated list, items should have a space between each item.
 
 # MYR Source Code
 The MYR source code style guide is enforced through eslint. The set of rules can be found in .eslintrc.json.
