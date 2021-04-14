@@ -3,6 +3,8 @@ MYR is an online editor for editing and viewing virtual worlds and effects. The 
 
 MYR uses Aframe, a fantastic open source project, to render objects and effects in the three-dimensional space. It is our hope to build on their amazing work.
 
+The source code is auto-documented at [learnmyr.org/docs](https://learnmyr.org/docs).
+
 To contribute to MYR:
 * If you have feature requests or suggestions, please add them to the [projects board](https://github.com/isenseDev/MYR/projects).  
   * If you're not a part of the MYR team, please send your ideas to [support@learnmyr.org](mailto:support@learnmyr.org).
