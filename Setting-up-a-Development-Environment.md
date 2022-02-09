@@ -3,6 +3,7 @@
     1. If you are on windows. You have to enable [Windows Subsystem for Linux(WSL)](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and install Linux Distro to your machine to install NVM.
 1. Run `nvm install 12.18.2` to install Node 12.18.2.
 1. Run `nvm use 12.18.2 --default` to set the Node version.
+* Check your npm version(`npm --version npm`) and make sure the version is above v7 (if not upgrade with `npm install -g npm`)
 1. Install [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 1. Install [VSCode](https://code.visualstudio.com/). 
 1. Add the following extensions to VSCode.  
