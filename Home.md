@@ -14,12 +14,12 @@ MYR Servers:
  * [LearnMYR.org](https://learnmyr.org)
    * Production server
    * Deployed from master branch
- * [beta.learnmyr.org](https://beta.learnmyr.org)
+ * [dev.learnmyr.org](https://dev.learnmyr.org)
    * Staging server
    * Deployed from dev branch
    * Used to test final changes before going into production
    * Is 100% stable in theory
- * [dev.learnmyr.org](https://dev.learnmyr.org)
+ * [beta.learnmyr.org](https://beta.learnmyr.org)
    * Development server
    * Deployed from assorted branches
    * Used to test new features and proof of concepts
