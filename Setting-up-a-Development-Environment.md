@@ -27,3 +27,6 @@ git remote add upstream https://github.com/engaging-computing/MYR.git
 ## Connect with Backend
 MYR also requires a running backend to have full features. The backend must first be installed and then running at the same time as the MYR server is running. 
 The directions for installing the MYR backend are located in the [backend wiki](https://github.com/engaging-computing/MYR-backend/wiki/New-Developer-Guide)
+
+## Note on the OAuth2 Key
+It is very important that the developers have this key in **_both_** the front-end and back-end code, in the .env file. If it is only in one, then the developer will encounter an error every time the code is run, as well as trying to run actions that interact with the back-end.
