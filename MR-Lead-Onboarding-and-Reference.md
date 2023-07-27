@@ -9,7 +9,7 @@ These images only contain what are in their respective repositories, and are NOT
 
 Once the image is pushed to Quay, a [repository dispatch](https://github.com/peter-evans/repository-dispatch) is then sent to the [MYR-Build](https://github.com/engaging-computing/MYR-build) repository.  This triggers a pipeline to run, tying all 3 intermediate images together to make a complete image, called [myr](https://quay.io/repository/umlecg/myr) on Quay.
 
-On the dev/production servers there are 2 docker containers running (using [docker-compose](https://docs.docker.com/compose/) to orchestrate them), the MYR image and [watchtower](https://github.com/containrrr/watchtower).  Watchtower is used to keep the MYR image fully up to date.
+On the dev/production servers there are 2 docker containers running (using [docker-compose](https://docs.docker.com/compose/) to orchestrate them), the MYR image and [watchtower](https://github.com/containrrr/watchtower). Watchtower is used to keep the MYR image fully up to date.
 
 All images have tags showing which branch the image was built from.
 The dev tag is used for dev branches and used on [dev.learnmyr.org](http://dev.learnmyr.org/)
@@ -17,16 +17,16 @@ The master tag is used for master branches and used on [learnmyr.org](http://lea
 
 NOTE: To deploy a new version of MYR to production, simply push the dev branch to master on GitHub. On GitHub, switch to the dev branch, click “Contribute”, then make a pull request from dev to master. Then, merge the changes and it should automatically appear on MYR.
 NOTE: If I.T. reboots the server and an older version of MYR is running on learnmyr.org, there are a few things to check.
-Check to make sure both docker containers are running on the production server. SSH to the server and run sudo docker ps. There should be two containers, one called app_watchtower_1, and one called app_MYR_1. They should both say “Up” for status. 
-If that is not the issue, run sudo su app. This makes you the user “app” then run pm2 list. There should NOT be anything in the table other than “App name”, “id”, etc. If there is, run the command pm2 cleardump, as that should get rid of any version that is left of the old system.
+Check to make sure both docker containers are running on the production server. SSH to the server and run ```sudo docker ps```. There should be two containers, one called app_watchtower_1, and one called app_MYR_1. They should both say “Up” for status. 
+If that is not the issue, run ```sudo su app```. This makes you the user “app” then run pm2 list. There should NOT be anything in the table other than “App name”, “id”, etc. If there is, run the command ```pm2 cleardump```, as that should get rid of any version that is left of the old system.
 
 # Manual Deployment (usually for beta)
-In order to manually deploy MYR, you first must pull from each of the repositories that have changed since the last version.  In each of the repositories that have changed since the previous verslion, you must run the commands:
-npm install
-npm build
+In order to manually deploy MYR, you first must pull from each of the repositories that have changed since the last version.  In each of the repositories that have changed since the previous version, you must run the commands:
+* ```npm install```
+* ```npm build```
 
-Once that is completed, change to the frontend directory and npm run prod
-This will bring all the files from the different repositories together so that it can be run.  The last thing to do is reload the node process.  This is done by using [pm2](https://pm2.keymetrics.io/), to find the id of the process, run pm2 list.  Then to restart the process, run pm2 restart <id (usually 0)>.
+Once that is completed, change to the frontend directory and ```npm run prod```
+This will bring all the files from the different repositories together so that it can be run.  The last thing to do is reload the node process.  This is done by using [pm2](https://pm2.keymetrics.io/), to find the id of the process, run pm2 list.  Then to restart the process, run ```pm2 restart <id (usually 0)>```.
 
 # Updating Dependencies
 For MYR, Dependabot is used to help keep dependencies up to date.  This happens automatically, with Pull Requests opened on the GitHub repos.  If you cannot re-run CI checks on a failed PR (currently we have a flaky test), you can push an empty commit to force it.  This can be done via git commit --allow-empty -m <some descriptive message>. 
@@ -48,7 +48,7 @@ Steps:
 7. Finally, run the command “sudo service nginx restart”. Now you’re all set!
 
 # Security Headers
-As of right now (December 6, 2022), production and dev both have 5 security headers in place. To check the security headers, you can use a tool called shcheck. The instructions to use that tool are found online. If you want to edit/add security headers, go to either server, and cd into /etc/nginx/sites-enabled. The file node.conf has these headers. Simply run sudo nano node.conf, and this allows you to edit the file. Once done editing the file, save it and exit, then run sudo service nginx restart.
+As of right now (December 6, 2022), production and dev both have 5 security headers in place. To check the security headers, you can use a tool called shcheck. The instructions to use that tool are found online. If you want to edit/add security headers, go to either server, and cd into /etc/nginx/sites-enabled. The file node.conf has these headers. Simply run ```sudo nano node.conf```, and this allows you to edit the file. Once done editing the file, save it and exit, then run sudo service nginx restart.
 As of now, the header for Content Security Policy does NOT work and if added, will crash the website. If you are playing around with headers and the website crashes, just delete the headers you added and restart with the sudo service nginx restart command. If that does not work, run sudo reboot, which will completely reboot the server.
 This page can be helpful: https://webdock.io/en/docs/how-guides/security-guides/how-to-configure-security-headers-in-nginx-and-apache
 
