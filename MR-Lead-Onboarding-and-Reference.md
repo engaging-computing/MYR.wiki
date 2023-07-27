@@ -36,7 +36,7 @@ If there is an instance in which you only want a certain thing to be pushed to m
 NOTE: As of the time of writing this (John K), I have only done the second method, as I was not able to make the cherry-pick command work, but it is worth looking into more, as it is more useful for larger commits.
 
 # SSL Certificates
-	The SSL certificates used to encrypt HTTP traffic to and from the MYR servers expire once a year.  Currently this is going to happen on September 27th, 2023.  In order to renew, contact Fred to open a ticket with IT to renew it.
+The SSL certificates used to encrypt HTTP traffic to and from the MYR servers expire once a year.  Currently this is going to happen on September 27th, 2023.  In order to renew, contact Fred to open a ticket with IT to renew it.
 
 Steps:
 1. MUST have SSH access to the servers. Have Fred or the current Lead add you. Also, have them make you a sudoer. 
